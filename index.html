@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For My Dearest Friend, Clemy</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Playfair Display', serif;
+      background: linear-gradient(135deg, #f9f7f4, #f6ede4);
+      color: #3a2e2e;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      min-height: 100vh;
+      text-align: center;
+      overflow-x: hidden;
+      padding-bottom: 80px;
+      position: relative;
+    }
+
+    h1 {
+      font-size: 3rem;
+      color: #000000;
+      margin: 1rem 0;
+      letter-spacing: 1px;
+      position: relative;
+    }
+
+    h1::after {
+      content: '';
+      display: block;
+      width: 80px;
+      height: 3px;
+      background: #b49a7d;
+      margin: 10px auto 0;
+      border-radius: 2px;
+    }
+
+    .text-block {
+      max-width: 750px;
+      background: rgba(255, 255, 255, 0.85);
+      padding: 25px 35px;
+      border-radius: 20px;
+      margin: 1rem;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+      line-height: 1.8;
+      font-size: 1.1rem;
+      position: relative;
+      border-left: 4px solid #b49a7d;
+      border-right: 4px solid #b49a7d;
+    }
+
+    .poem {
+      margin-top: 2rem;
+      font-style: italic;
+      color: #5a4a3b;
+      background: rgba(255, 248, 240, 0.85);
+      padding: 20px 30px;
+      border-radius: 20px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+      max-width: 650px;
+      margin-left: auto;
+      margin-right: auto;
+      border-top: 2px solid #b49a7d;
+      border-bottom: 2px solid #b49a7d;
+    }
+
+    .images {
+      margin: 2rem 0;
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .images img {
+      max-width: 300px;
+      border-radius: 20px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+      transition: transform 0.3s ease;
+      border: 2px solid #b49a7d;
+    }
+
+    .images img:hover {
+      transform: scale(1.05) rotate(1deg);
+    }
+
+    .signature {
+      margin-top: 2rem;
+      font-weight: 600;
+      color: #b49a7d;
+    }
+
+    .surprise {
+      margin-top: 2rem;
+      background: #f9f7f4;
+      border: 1px solid #e6dacd;
+      border-radius: 12px;
+      padding: 15px 25px;
+      font-size: 1rem;
+      cursor: pointer;
+      color: #b49a7d;
+      transition: all 0.3s ease;
+    }
+
+    .surprise:hover {
+      background: #b49a7d;
+      color: white;
+    }
+
+    .hidden-message {
+      display: none;
+      margin-top: 1.5rem;
+      font-size: 1.1rem;
+      color: #5a4a3b;
+    }
+
+    footer {
+      width: 100%;
+      text-align: center;
+      padding: 15px 0;
+      font-size: 0.9rem;
+      color: #b49a7d;
+      background: rgba(255, 255, 255, 0.9);
+      position: relative;
+      margin-top: auto;
+      border-top: 2px solid #b49a7d;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>For My Dearest Friend, Clemy 💫</h1>
+
+  <div class="text-block">
+    <p>There are friends who walk beside us, and then there are souls like you — the ones who stay, who hold our hearts with both hands and remind us what kindness truly feels like.</p>
+    <p>Clemy, you have been my calm in chaos, my laughter in quiet moments, and my proof that true friendship still exists.</p>
+    <p>I’ll never forget how you stood by me when I needed it most — the way you cared, the love you gave so freely, and how deeply you embraced not just me, but Kaylee and my family too.</p>
+    <p>You’ve shown me what it means to be seen, supported, and loved without condition.</p>
+    <p>I thank God for you every single day, and I hope you always know how treasured you truly are in my life. ❤️</p>
+  </div>
+
+  <div class="poem">
+    <p>Your friendship blooms in gentle light,<br>
+    A steady star through every night.<br>
+    With every smile, with every call,<br>
+    You’ve made my world more beautiful.</p>
+  </div>
+
+  <div class="images">
+    <img src="a.jpeg" alt="Clemy Image 1">
+    <img src="b.jpeg" alt="Clemy Image 2">
+  </div>
+
+  <div class="signature">— With love, Yunis 🌷</div>
+
+  <div class="surprise" onclick="revealMessage()">💌 Tap to reveal a surprise</div>
+  <div class="hidden-message" id="hiddenMessage">No matter where life takes us, you’ll always have a home in my heart. 💖</div>
+
+  <footer>© 2025 printedlove_mag. All rights reserved.</footer>
+
+  <script>
+    function revealMessage() {
+      document.getElementById('hiddenMessage').style.display = 'block';
+    }
+  </script>
+
+</body>
+</html>
